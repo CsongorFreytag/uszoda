@@ -6,38 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:FLOW Yoga Debrecen
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
-UID:e4b072a0d69ca2e5a75e7cf6210e3463@flowyoga
-DTSTAMP:20261129T135452Z
-DTSTART;TZID=Europe/Budapest:20261129T170000
-DTEND;TZID=Europe/Budapest:20261129T181500
-SUMMARY:Gyertyafényes jóga - Lilla
-DESCRIPTION:Terem: FLOW
-URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
- nt=2iUWOGOI&source=widget
-END:VEVENT
-BEGIN:VEVENT
-UID:eb61b302151a6a6b496e6f372f8bdc44@flowyoga
-DTSTAMP:20261129T135452Z
-DTSTART;TZID=Europe/Budapest:20261130T190000
-DTEND;TZID=Europe/Budapest:20261130T201500
-SUMMARY:Gerincjóga - Lilla
-DESCRIPTION:Intenzitás: alacsony/közepes intenzitású\nTerem: FLOW
-URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
- nt=2iUVNKDe&source=widget
-END:VEVENT
-BEGIN:VEVENT
-UID:8537956c1ea29e949aa495e77879ddab@flowyoga
-DTSTAMP:20261129T135452Z
-DTSTART;TZID=Europe/Budapest:20261201T191500
-DTEND;TZID=Europe/Budapest:20261201T203000
-SUMMARY:Aerial jóga - Kitti
-DESCRIPTION:Intenzitás: közepes intenzitású\nTerem: FLOW
-URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
- nt=2nkwsP8A&source=widget
-END:VEVENT
-BEGIN:VEVENT
 UID:96944d335677560cfb07b838dcbc219d@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261202T190000
 DTEND;TZID=Europe/Budapest:20261202T201500
 SUMMARY:Gerincjóga - Lilla
@@ -47,7 +17,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:14d797b9afb9df39fa04d196f3bdcab4@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261203T191500
 DTEND;TZID=Europe/Budapest:20261203T203000
 SUMMARY:Hatha jóga - Kitti
@@ -57,7 +27,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:0256c21d524e93484a0709b88914ae34@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261206T151500
 DTEND;TZID=Europe/Budapest:20261206T163000
 SUMMARY:Aerial jóga - Kitti
@@ -67,7 +37,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:6405396afb89bc97484b5ac89ed5d8ba@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261206T170000
 DTEND;TZID=Europe/Budapest:20261206T181500
 SUMMARY:Stresszoldó jóga - Lilla
@@ -77,7 +47,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:55042171b1cb98187195e9a20c7db302@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261207T190000
 DTEND;TZID=Europe/Budapest:20261207T201500
 SUMMARY:Gerincjóga - Lilla
@@ -87,7 +57,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:cc46182f18860f75f70cdcda1fc3de11@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261208T191500
 DTEND;TZID=Europe/Budapest:20261208T203000
 SUMMARY:Aerial jóga - Kitti
@@ -97,7 +67,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:d9768add59992e4eecc11b6bc6c1083c@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261209T190000
 DTEND;TZID=Europe/Budapest:20261209T201500
 SUMMARY:Gerincjóga - Ildi
@@ -107,7 +77,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:aeaed712d0aa08e7ba1e43db7194f70a@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261210T191500
 DTEND;TZID=Europe/Budapest:20261210T203000
 SUMMARY:Csípőnyitó aerial jóga - Kitti
@@ -117,12 +87,62 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:bf2727f9b80458d66e9752a24c643cb3@flowyoga
-DTSTAMP:20261129T135452Z
+DTSTAMP:20261201T232308Z
 DTSTART;TZID=Europe/Budapest:20261213T170000
 DTEND;TZID=Europe/Budapest:20261213T181500
 SUMMARY:Adventi hangfürdő & jóga - Kitti
 DESCRIPTION:Terem: FLOW
 URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=2nky1kuk&source=widget
+END:VEVENT
+BEGIN:VEVENT
+UID:c0bb2f9dd27509b535268a6a68ed8bf5@flowyoga
+DTSTAMP:20261201T232308Z
+DTSTART;TZID=Europe/Budapest:20261214T190000
+DTEND;TZID=Europe/Budapest:20261214T201500
+SUMMARY:Gerincjóga - Kitti
+DESCRIPTION:Intenzitás: alacsony/közepes intenzitású\nTerem: FLOW
+URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
+ nt=2nklqTok&source=widget
+END:VEVENT
+BEGIN:VEVENT
+UID:4b8e2846e19f327ea4272ca44bddd409@flowyoga
+DTSTAMP:20261201T232308Z
+DTSTART;TZID=Europe/Budapest:20261215T191500
+DTEND;TZID=Europe/Budapest:20261215T203000
+SUMMARY:Aerial jóga - Lilla
+DESCRIPTION:Intenzitás: közepes intenzitású\nTerem: FLOW
+URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
+ nt=2nkwJBII&source=widget
+END:VEVENT
+BEGIN:VEVENT
+UID:9c16bbce1d66cc4f6d8654564adb46b7@flowyoga
+DTSTAMP:20261201T232308Z
+DTSTART;TZID=Europe/Budapest:20261216T190000
+DTEND;TZID=Europe/Budapest:20261216T201500
+SUMMARY:Gerincjóga - Kitti
+DESCRIPTION:Terem: FLOW
+URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
+ nt=2nkocVmE&source=widget
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1d4c4904bd7f78e546d73cc43ce981@flowyoga
+DTSTAMP:20261201T232308Z
+DTSTART;TZID=Europe/Budapest:20261217T191500
+DTEND;TZID=Europe/Budapest:20261217T203000
+SUMMARY:Pilates - Lilla
+DESCRIPTION:Intenzitás: közepes/magas intenzitású\nTerem: FLOW
+URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
+ nt=320Z1u12&source=widget
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb5c662125a924d615660da6619c564@flowyoga
+DTSTAMP:20261201T232308Z
+DTSTART;TZID=Europe/Budapest:20261220T170000
+DTEND;TZID=Europe/Budapest:20261220T181500
+SUMMARY:Gyertyafényes jóga - Lilla
+DESCRIPTION:Intenzitás: közepes intenzitású\nTerem: FLOW
+URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
+ nt=2nkydUVq&source=widget
 END:VEVENT
 END:VCALENDAR
