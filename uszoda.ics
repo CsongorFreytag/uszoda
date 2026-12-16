@@ -6,56 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Debreceni Sportuszoda - szabad sávok
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
-UID:792c49094340e1f180e2b645ea102765@uszoda
-DTSTAMP:20261214T215433Z
-DTSTART;TZID=Europe/Budapest:20261214T060000
-DTEND;TZID=Europe/Budapest:20261214T173000
-SUMMARY:Szabad sávok (10/10) – 50m-es medence
-DESCRIPTION:Szabad sávok: 9 sáv\, 8 sáv\, 7 sáv\, 6 sáv\, 5 sáv\, 4 
- sáv\, 3 sáv\, 2 sáv\, 1 sáv\, 0 sáv
-LOCATION:Debreceni Sportuszoda
-URL:https://www.debrecenisportuszoda.hu/palyabeosztas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a7d344e7045755adfce327498e43c65d@uszoda
-DTSTAMP:20261214T215433Z
-DTSTART;TZID=Europe/Budapest:20261214T200000
-DTEND;TZID=Europe/Budapest:20261214T213000
-SUMMARY:Szabad sávok (10/10) – 50m-es medence
-DESCRIPTION:Szabad sávok: 9 sáv\, 8 sáv\, 7 sáv\, 6 sáv\, 5 sáv\, 4 
- sáv\, 3 sáv\, 2 sáv\, 1 sáv\, 0 sáv
-LOCATION:Debreceni Sportuszoda
-URL:https://www.debrecenisportuszoda.hu/palyabeosztas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:591b664018a79893ea4dad67a36f046e@uszoda
-DTSTAMP:20261214T215433Z
-DTSTART;TZID=Europe/Budapest:20261215T060000
-DTEND;TZID=Europe/Budapest:20261215T173000
-SUMMARY:Szabad sávok (10/10) – 50m-es medence
-DESCRIPTION:Szabad sávok: 9 sáv\, 8 sáv\, 7 sáv\, 6 sáv\, 5 sáv\, 4 
- sáv\, 3 sáv\, 2 sáv\, 1 sáv\, 0 sáv
-LOCATION:Debreceni Sportuszoda
-URL:https://www.debrecenisportuszoda.hu/palyabeosztas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1924ea8c127e4bbbb42832d2db01d299@uszoda
-DTSTAMP:20261214T215433Z
-DTSTART;TZID=Europe/Budapest:20261215T200000
-DTEND;TZID=Europe/Budapest:20261215T213000
-SUMMARY:Szabad sávok (10/10) – 50m-es medence
-DESCRIPTION:Szabad sávok: 9 sáv\, 8 sáv\, 7 sáv\, 6 sáv\, 5 sáv\, 4 
- sáv\, 3 sáv\, 2 sáv\, 1 sáv\, 0 sáv
-LOCATION:Debreceni Sportuszoda
-URL:https://www.debrecenisportuszoda.hu/palyabeosztas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:4b9fe02e26b4f2f3d887c2ecbfa1516f@uszoda
-DTSTAMP:20261214T215433Z
+DTSTAMP:20261216T154425Z
 DTSTART;TZID=Europe/Budapest:20261216T060000
 DTEND;TZID=Europe/Budapest:20261216T173000
 SUMMARY:Szabad sávok (10/10) – 50m-es medence
@@ -67,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:887dc199a3d4edce65017ec57c796a3c@uszoda
-DTSTAMP:20261214T215433Z
+DTSTAMP:20261216T154425Z
 DTSTART;TZID=Europe/Budapest:20261216T200000
 DTEND;TZID=Europe/Budapest:20261216T213000
 SUMMARY:Szabad sávok (10/10) – 50m-es medence
