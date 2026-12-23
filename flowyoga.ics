@@ -6,28 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:FLOW Yoga Debrecen
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
-UID:e5990659ada35b29875a95b12b6b28f9@flowyoga
-DTSTAMP:20261221T123113Z
-DTSTART;TZID=Europe/Budapest:20261221T190000
-DTEND;TZID=Europe/Budapest:20261221T201500
-SUMMARY:Gerincjóga - Lilla
-DESCRIPTION:Intenzitás: alacsony/közepes intenzitású\nTerem: FLOW
-URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
- nt=2nklDtPq&source=widget
-END:VEVENT
-BEGIN:VEVENT
-UID:301931772b0edd2f6a93c3166e360d37@flowyoga
-DTSTAMP:20261221T123113Z
-DTSTART;TZID=Europe/Budapest:20261222T191500
-DTEND;TZID=Europe/Budapest:20261222T203000
-SUMMARY:Aerial jóga - Kitti
-DESCRIPTION:Intenzitás: közepes intenzitású\nTerem: FLOW
-URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
- nt=2nkwNNRK&source=widget
-END:VEVENT
-BEGIN:VEVENT
 UID:d886e37eda022f082124da56cd7954b6@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20261223T190000
 DTEND;TZID=Europe/Budapest:20261223T201500
 SUMMARY:Gerincjóga - Kitti
@@ -37,7 +17,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb775ca1197399133f7ba8aa3250452@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20261227T180000
 DTEND;TZID=Europe/Budapest:20261227T191500
 SUMMARY:Stresszoldó jóga - Lilla
@@ -47,7 +27,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:c9003f10463af37fc5e0c27373f2793c@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20261228T183000
 DTEND;TZID=Europe/Budapest:20261228T194500
 SUMMARY:Gerincjóga - Lilla
@@ -57,7 +37,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0b90b9e181125b4c3dda00c41ebbed@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20261229T183000
 DTEND;TZID=Europe/Budapest:20261229T194500
 SUMMARY:Aerial jóga - Kitti
@@ -67,7 +47,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:012ad73b98ce429b61373a359d3bee56@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20261230T183000
 DTEND;TZID=Europe/Budapest:20261230T194500
 SUMMARY:Pezsgő & jóga - Kitti
@@ -76,18 +56,18 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=2nkotHWM&source=widget
 END:VEVENT
 BEGIN:VEVENT
-UID:3100596ade1ca2f65364f5b27b9f5ca1@flowyoga
-DTSTAMP:20261221T123113Z
+UID:4fabf1e0bc2ac32782fdac40bab4d721@flowyoga
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20270103T170000
 DTEND;TZID=Europe/Budapest:20270103T181500
-SUMMARY:Stresszoldó jóga - Lilla
+SUMMARY:Hangfürdő & jóga - Kitti
 DESCRIPTION:Intenzitás: alacsony/közepes intenzitású\nTerem: FLOW
 URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=2rMGmQqQ&source=widget
 END:VEVENT
 BEGIN:VEVENT
 UID:93527164eb03653b52b0e147304ac389@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20270104T190000
 DTEND;TZID=Europe/Budapest:20270104T201500
 SUMMARY:Gerincjóga - Lilla
@@ -97,7 +77,7 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
 END:VEVENT
 BEGIN:VEVENT
 UID:e10a538ba115fa384b0554f5d1acb73d@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20270105T191500
 DTEND;TZID=Europe/Budapest:20270105T203000
 SUMMARY:Aerial jóga - Kitti
@@ -106,18 +86,18 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=2rMxYymQ&source=widget
 END:VEVENT
 BEGIN:VEVENT
-UID:1cdbfbab4a42b13e9e2e866567f8eea1@flowyoga
-DTSTAMP:20261221T123113Z
+UID:298c8cc3bb56dc24d20f1e3c69afd6aa@flowyoga
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20270106T190000
 DTEND;TZID=Europe/Budapest:20270106T201500
-SUMMARY:Gerincjóga - Lilla
+SUMMARY:Gerincjóga - Ildi
 DESCRIPTION:Terem: FLOW
 URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=2rMsySIg&source=widget
 END:VEVENT
 BEGIN:VEVENT
 UID:b993edfe15253d5f2c438f37d8417690@flowyoga
-DTSTAMP:20261221T123113Z
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20270107T191500
 DTEND;TZID=Europe/Budapest:20270107T203000
 SUMMARY:Csípőnyitó aerial jóga - Kitti
@@ -126,12 +106,12 @@ URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=3210QLWU&source=widget
 END:VEVENT
 BEGIN:VEVENT
-UID:f3761fbb90938e5f58eb41d17287bea8@flowyoga
-DTSTAMP:20261221T123113Z
+UID:0fc9f4a803312ced08062048746b287a@flowyoga
+DTSTAMP:20261223T115709Z
 DTSTART;TZID=Europe/Budapest:20270110T170000
 DTEND;TZID=Europe/Budapest:20270110T181500
-SUMMARY:Stresszoldó jóga - Ildi
-DESCRIPTION:Intenzitás: alacsony/közepes intenzitású\nTerem: FLOW
+SUMMARY:Stresszoldó jóga - Lilla
+DESCRIPTION:Intenzitás: közepes intenzitású\nTerem: FLOW
 URL:https://www.motibro.com/login?club=flow-yoga-debrecen&page=booking&eve
  nt=2rMGveIU&source=widget
 END:VEVENT
