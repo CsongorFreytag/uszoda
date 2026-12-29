@@ -6,10 +6,67 @@ METHOD:PUBLISH
 X-WR-CALNAME:Debreceni Sportuszoda - 25m - szabad sávok
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
-UID:e0ff4db2d8660199a8a27a43bd86982b@uszoda
-DTSTAMP:20261216T154425Z
-DTSTART;TZID=Europe/Budapest:20261216T060000
-DTEND;TZID=Europe/Budapest:20261216T070000
+UID:0f88da285a9973f953281ab1f9151135@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T060000
+DTEND;TZID=Europe/Budapest:20270104T070000
+SUMMARY:Szabad sávok (6/6) – 25m-es medence
+DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv\, 6 
+ sáv
+LOCATION:Debreceni Sportuszoda
+URL:https://www.debrecenisportuszoda.hu/palyabeosztas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b43738831c33c68db7f79dd0d9364a2@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T070000
+DTEND;TZID=Europe/Budapest:20270104T080000
+SUMMARY:Szabad sávok (5/6) – 25m-es medence
+DESCRIPTION:Szabad sávok: 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv\, 6 sáv
+LOCATION:Debreceni Sportuszoda
+URL:https://www.debrecenisportuszoda.hu/palyabeosztas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9116d390f418af14de34cbf58be9e538@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T080000
+DTEND;TZID=Europe/Budapest:20270104T090000
+SUMMARY:Szabad sávok (3/6) – 25m-es medence
+DESCRIPTION:Szabad sávok: 4 sáv\, 5 sáv\, 6 sáv
+LOCATION:Debreceni Sportuszoda
+URL:https://www.debrecenisportuszoda.hu/palyabeosztas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:778f6b065a0fb2f07f204663a150e4b8@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T090000
+DTEND;TZID=Europe/Budapest:20270104T170000
+SUMMARY:Szabad sávok (6/6) – 25m-es medence
+DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv\, 6 
+ sáv
+LOCATION:Debreceni Sportuszoda
+URL:https://www.debrecenisportuszoda.hu/palyabeosztas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89d6ffa938a7128bcad184fb2d9d7a94@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T170000
+DTEND;TZID=Europe/Budapest:20270104T190000
+SUMMARY:Szabad sávok (4/6) – 25m-es medence
+DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv
+LOCATION:Debreceni Sportuszoda
+URL:https://www.debrecenisportuszoda.hu/palyabeosztas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef390b79f683ff687ba77ee04a7a2bd0@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T190000
+DTEND;TZID=Europe/Budapest:20270104T200000
 SUMMARY:Szabad sávok (5/6) – 25m-es medence
 DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv
 LOCATION:Debreceni Sportuszoda
@@ -17,34 +74,10 @@ URL:https://www.debrecenisportuszoda.hu/palyabeosztas
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:57d836090ee5c344f77f141771658abb@uszoda
-DTSTAMP:20261216T154425Z
-DTSTART;TZID=Europe/Budapest:20261216T070000
-DTEND;TZID=Europe/Budapest:20261216T143000
-SUMMARY:Szabad sávok (6/6) – 25m-es medence
-DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv\, 6 
- sáv
-LOCATION:Debreceni Sportuszoda
-URL:https://www.debrecenisportuszoda.hu/palyabeosztas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2b29d1519d765e9dca80dcd0c360d91c@uszoda
-DTSTAMP:20261216T154425Z
-DTSTART;TZID=Europe/Budapest:20261216T190000
-DTEND;TZID=Europe/Budapest:20261216T200000
-SUMMARY:Szabad sávok (6/6) – 25m-es medence
-DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv\, 6 
- sáv
-LOCATION:Debreceni Sportuszoda
-URL:https://www.debrecenisportuszoda.hu/palyabeosztas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a1bf04c742a4c5537583ec6959b9e00a@uszoda
-DTSTAMP:20261216T154425Z
-DTSTART;TZID=Europe/Budapest:20261216T200000
-DTEND;TZID=Europe/Budapest:20261216T210000
+UID:637c34aba7de8b9aed4fa9ee79a92f5d@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T200000
+DTEND;TZID=Europe/Budapest:20270104T210000
 SUMMARY:🔴 Szabad sávok (2/6) – 25m-es medence
 DESCRIPTION:Szabad sávok: 5 sáv\, 6 sáv
 LOCATION:Debreceni Sportuszoda
@@ -53,10 +86,10 @@ TRANSP:TRANSPARENT
 COLOR:red
 END:VEVENT
 BEGIN:VEVENT
-UID:c2b7874444dc03be8c133bfbeef293a0@uszoda
-DTSTAMP:20261216T154425Z
-DTSTART;TZID=Europe/Budapest:20261216T210000
-DTEND;TZID=Europe/Budapest:20261216T213000
+UID:c70a89168f334472897fd92d9cb1b808@uszoda
+DTSTAMP:20261229T131416Z
+DTSTART;TZID=Europe/Budapest:20270104T210000
+DTEND;TZID=Europe/Budapest:20270104T213000
 SUMMARY:Szabad sávok (6/6) – 25m-es medence
 DESCRIPTION:Szabad sávok: 1 sáv\, 2 sáv\, 3 sáv\, 4 sáv\, 5 sáv\, 6 
  sáv
